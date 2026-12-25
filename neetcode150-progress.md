@@ -30,7 +30,7 @@ _Last updated: 25 Dec 2026_
 | 1752 | Check if Array is Sorted and Rotated | Arrays | Approach learned (count drops) |
 | 26 | Remove Duplicates from Sorted Array | Two Pointers | Done |
 | 347 | Top K Frequent Elements | Arrays & Hashing | Solution walked through (bucket sort) |
-| 271 | Encode and Decode Strings | Arrays & Hashing | **In progress** (`encode` mostly there, `decode` to write) |
+| 271 | Encode and Decode Strings | Arrays & Hashing | Done |
 | 238 | Product of Array Except Self | Arrays & Hashing | Prefix/suffix version works; **O(1)-space version to try** |
 | 36 | Valid Sudoku | Arrays & Hashing | Done (needed the `'.'` skip) |
 | 128 | Longest Consecutive Sequence | Arrays & Hashing | Done |
